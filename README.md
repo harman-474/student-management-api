@@ -138,25 +138,16 @@ Create a database:
 CREATE DATABASE student_management;
 ```
 
-Update `application.properties` with your MySQL username and password.
+Set your MySQL credentials:
+
+- Update `spring.datasource.username` if needed.
+- Create an environment variable named `DB_PASSWORD` containing your MySQL password.
 
 ### Run the project
 
 ```bash
 mvn spring-boot:run
 ```
-
----
-
-## Future Improvements
-
-* Spring Security
-* JWT Authentication
-* Role-Based Authorization
-* DTO Layer
-* Unit & Integration Testing
-* Docker Support
-* OpenAPI / Swagger Documentation (when fully compatible with Spring Boot 4)
 
 ---
 
