@@ -1,0 +1,29 @@
+package com.harman.studentmanagementapi.service;
+
+import com.harman.studentmanagementapi.entity.Attendance;
+import com.harman.studentmanagementapi.repository.AttendanceRepository;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class AttendanceService {
+
+    private final AttendanceRepository repository;
+
+    public AttendanceService(AttendanceRepository repository) {
+        this.repository = repository;
+    }
+
+    public List<Attendance> getAllAttendance() {
+        return repository.findAll();
+    }
+
+    public Attendance saveAttendance(Attendance attendance) {
+        return repository.save(attendance);
+    }
+
+    public void deleteAttendance(Long id) {
+        repository.deleteById(id);
+    }
+}
